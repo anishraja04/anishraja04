@@ -1,7 +1,7 @@
 <h1 align="center">Md Anish Ahamad</h1>
 
 <p align="center">
-  AI evaluation &nbsp;·&nbsp; task and verifier authoring &nbsp;·&nbsp; backend engineering
+  Frontier AI evaluation &nbsp;·&nbsp; SWE and long-horizon agent tasks &nbsp;·&nbsp; backend engineering
 </p>
 
 <p align="center">
@@ -13,8 +13,8 @@
 </p>
 
 <p align="center">
-  I turn domain problems into executable benchmark tasks: the environment, the<br/>
-  reference solution and the scorer, across data engineering, STEM and CFD.
+  I turn real engineering problems into executable benchmark tasks: the environment,<br/>
+  the reference solution and the scorer, across SWE, long-horizon engineering and STEM.
 </p>
 
 <p align="center">
@@ -27,20 +27,20 @@
 
 ## Benchmark & evaluation work
 
-My day job is adversarial: take a domain problem, turn it into an executable task, then build the
-scorer that decides whether an agent genuinely solved it or merely looked like it did.
+My day job is adversarial: take a real engineering problem, turn it into an executable task, then
+build the scorer that decides whether an agent genuinely solved it or merely looked like it did.
+Frontier models, SWE agents, and long-horizon tasks where reliability compounds over many steps.
 
-| Where | Benchmark | What |
+| Where | Area | What |
 | --- | --- | --- |
-| **Handshake AI** | Terminal-Bench 2 | Benchmark task development, authoring tasks that evaluate AI agents working in terminal environments. |
-| **Handshake AI** | Terminal-Bench 4 | Benchmark task development, hands-on across task authoring and grading agent output. |
-| **Handshake AI** | STEM (Engineering) | Engineering-domain task authoring, where a correct answer has to come from the underlying physics rather than from pattern-matching the prompt. |
-| **Mercor** | Long-horizon engineering | Task author for long-horizon engineering tasks, building the environment, the scorer and the validation evidence. |
-| **Chegg** | STEM (Computer Science) | Subject matter expert and STEM task author in computer science, writing and reviewing worked solutions that have to be correct end to end rather than plausible. |
-| **Alignerr** | | CFD task design on **OpenFOAM**, turning simulation problems into checkable engineering tasks. |
-| **Ethara AI** · onsite | | LLM post-training. |
+| **Mercor** | Long-horizon engineering, SWE | Author, reviewer and auditor. Build the environment, the scorer and the validation evidence, then review other authors' packages for leaked answers and scorers that grade shape instead of outcome. |
+| **Handshake AI** | Frontier model evaluation | Research level STEM tasks in physics and computer science, each with a full worked derivation, a single numerical answer and a Python reference solution. |
+| **Handshake AI** | Terminal agent benchmarks | Task authoring for agents working in terminal environments, plus grading agent output and reading trajectories. |
+| **Chegg** | STEM, computer science | Subject matter expert and STEM task author, writing and reviewing worked solutions that have to be correct end to end rather than plausible. |
+| **Alignerr** | Engineering simulation | CFD task design on **OpenFOAM**, turning simulation problems into checkable engineering tasks. |
+| **Ethara AI** · onsite | LLM post-training | Dataset refinement, prompt engineering and failure analysis. |
 
-**Domains I have authored in:** data engineering · STEM and engineering · computer science · computational fluid dynamics
+**What I work on:** frontier model evaluation · SWE agent tasks · long-horizon engineering · data engineering · physics and computer science · computational fluid dynamics
 
 ### What a task package actually contains
 
