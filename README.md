@@ -44,9 +44,9 @@ Frontier models, SWE agents, and long-horizon tasks where reliability compounds 
 | Where | Area | What |
 | --- | --- | --- |
 | **AfterQuery** | Frontier physics evaluation | Research level physics problems for frontier model evaluation, each with a full worked derivation, a single numerical answer and a Python reference solution. Particle physics, quantum optics and magnetic resonance. |
-| **Mercor** | Long-horizon engineering, SWE | Author, reviewer and auditor. Build the environment, the scorer and the validation evidence, then review other authors' packages for leaked answers and scorers that grade shape instead of outcome. |
+| **Mercor** | Long-horizon engineering | Author, reviewer and auditor. Build the environment, the scorer and the validation evidence, then review other authors' packages for leaked answers and scorers that grade shape instead of outcome. |
 | **Handshake AI** | Frontier model evaluation | Research level STEM tasks in physics and computer science, each with a full worked derivation, a single numerical answer and a Python reference solution. |
-| **Handshake AI** | Terminal agent benchmarks | Task authoring for agents working in terminal environments, plus grading agent output and reading trajectories. |
+| **Handshake AI** | SWE and terminal agents | SWE agent task authoring and terminal agent benchmarks, plus grading agent output and reading trajectories. |
 | **Chegg** | STEM, computer science | Subject matter expert and STEM task author. Wrote and reviewed worked solutions that had to be correct end to end rather than plausible. |
 | **Alignerr** | Engineering simulation | CFD task design on **OpenFOAM**, turning simulation problems into checkable engineering tasks. |
 | **Ethara AI** · onsite | LLM post-training | Dataset refinement, prompt engineering and failure analysis. |
