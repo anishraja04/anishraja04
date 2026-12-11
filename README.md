@@ -170,6 +170,10 @@ engine, a Docker environment, and a scorer running 16 hidden input corpora again
 
 ## Projects
 
+**[incident-gym](https://github.com/anishraja04/incident-gym)** - an RL environment for coding
+agents: seeded production bugs, hidden checks in separate processes, every task calibrated against
+seven cheating policies, Harbor export, and recorded agent runs across four difficulty tiers.
+
 **[incident-engineer](https://github.com/anishraja04/incident-engineer)** - two agents that find and fix
 real bugs. A fix is only accepted once the full test suite passes. **11 of 11** incidents resolved,
 against **0 of 11** for a single-prompt baseline. The gate is the point: the agent does not get to
