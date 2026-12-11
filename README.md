@@ -18,6 +18,14 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Frontier_tasks_authored-500%2B-5B2A86?style=for-the-badge" height="26" alt="Frontier evaluation tasks authored" />&nbsp;
+  <img src="https://img.shields.io/badge/Long--horizon_tasks-100%2B-0B6477?style=for-the-badge" height="26" alt="Long-horizon tasks authored" />&nbsp;
+  <img src="https://img.shields.io/badge/SWE_agent_tasks-100%2B-14746F?style=for-the-badge" height="26" alt="SWE agent tasks authored" />&nbsp;
+  <img src="https://img.shields.io/badge/Reviewed_%26_audited-400%2B-8A3324?style=for-the-badge" height="26" alt="Tasks reviewed and audited" />&nbsp;
+  <img src="https://img.shields.io/badge/Approval_rate-95%25%2B-18A05F?style=for-the-badge" height="26" alt="Approval rate" />
+</p>
+
+<p align="center">
   <a href="https://github.com/BasedHardware/omi/pulls?q=is%3Apr+author%3Aanishraja04"><img src="https://img.shields.io/badge/omi_CLI-11_pull_requests-0B6477?style=for-the-badge&logo=github&logoColor=white" height="26" alt="omi pull requests" /></a>&nbsp;
   <a href="https://github.com/search?q=is%3Apr+author%3Aanishraja04&type=pullrequests"><img src="https://img.shields.io/badge/Open_source-PRs-24292F?style=for-the-badge&logo=git&logoColor=white" height="26" alt="Open-source pull requests" /></a>&nbsp;
   <a href="https://anishahamad.com"><img src="https://img.shields.io/badge/Portfolio-anishahamad.com-18A05F?style=for-the-badge&logo=firefox&logoColor=white" height="26" alt="Portfolio" /></a>
@@ -30,6 +38,8 @@
 My day job is adversarial: take a real engineering problem, turn it into an executable task, then
 build the scorer that decides whether an agent genuinely solved it or merely looked like it did.
 Frontier models, SWE agents, and long-horizon tasks where reliability compounds over many steps.
+**500+** frontier evaluation tasks authored, **100+** long-horizon and **100+** SWE agent tasks, and
+**400+** task packages reviewed and audited, at a **95%+** approval rate.
 
 | Where | Area | What |
 | --- | --- | --- |
